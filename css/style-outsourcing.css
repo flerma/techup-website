@@ -1,0 +1,771 @@
+/* Outsourcing Specific Styles */
+
+/* Hero Outsourcing */
+.hero-outsourcing {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #fef3c7 0%, #f59e0b 100%);
+    overflow: hidden;
+    padding-top: 80px;
+}
+
+.hero-outsourcing .hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0.1;
+}
+
+.hero-outsourcing .hero-pattern {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 80%, rgba(245, 158, 11, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(16, 185, 129, 0.3) 0%, transparent 50%);
+}
+
+.hero-outsourcing .hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-16);
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.urgency-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    background: var(--error-500);
+    color: white;
+    padding: var(--spacing-2) var(--spacing-4);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    margin-bottom: var(--spacing-6);
+    animation: pulse-red 2s infinite;
+}
+
+@keyframes pulse-red {
+    0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(239, 68, 68, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+}
+
+.hero-outsourcing .hero-title {
+    font-size: var(--font-size-6xl);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: var(--spacing-6);
+    color: var(--primary-900);
+}
+
+.hero-outsourcing .hero-subtitle {
+    font-size: var(--font-size-xl);
+    color: var(--primary-700);
+    margin-bottom: var(--spacing-8);
+    line-height: 1.7;
+}
+
+.hero-outsourcing .hero-subtitle strong {
+    color: var(--error-600);
+    background: rgba(239, 68, 68, 0.1);
+    padding: 0 var(--spacing-1);
+    border-radius: var(--radius-sm);
+}
+
+.hero-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-3);
+    margin-bottom: var(--spacing-8);
+}
+
+.benefit-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+    color: var(--primary-700);
+    font-weight: 500;
+}
+
+.benefit-item i {
+    color: var(--success-500);
+    font-size: var(--font-size-lg);
+}
+
+.hero-outsourcing .hero-cta {
+    display: flex;
+    gap: var(--spacing-4);
+    margin-bottom: var(--spacing-12);
+    flex-wrap: wrap;
+}
+
+.trust-indicators {
+    display: flex;
+    gap: var(--spacing-8);
+    background: rgba(255, 255, 255, 0.8);
+    padding: var(--spacing-6);
+    border-radius: var(--radius-xl);
+    backdrop-filter: blur(10px);
+}
+
+.trust-item {
+    text-align: center;
+}
+
+.trust-number {
+    display: block;
+    font-size: var(--font-size-3xl);
+    font-weight: 800;
+    color: var(--warning-600);
+    margin-bottom: var(--spacing-1);
+}
+
+.trust-label {
+    font-size: var(--font-size-sm);
+    color: var(--primary-600);
+    font-weight: 500;
+}
+
+/* Team Showcase */
+.team-showcase {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-4);
+}
+
+.team-member {
+    background: white;
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-6);
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-4);
+    transition: all var(--transition-normal);
+    border-left: 4px solid var(--success-500);
+}
+
+.team-member:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-xl);
+}
+
+.member-avatar {
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    background: var(--gradient-primary);
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: var(--font-size-xl);
+}
+
+.member-info h4 {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    color: var(--primary-900);
+    margin-bottom: var(--spacing-1);
+}
+
+.member-info p {
+    color: var(--primary-600);
+    font-size: var(--font-size-sm);
+    margin-bottom: var(--spacing-2);
+}
+
+.savings-badge {
+    background: var(--success-100);
+    color: var(--success-700);
+    padding: var(--spacing-1) var(--spacing-3);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+}
+
+/* Advantages Section */
+.advantages {
+    background: white;
+    padding: var(--spacing-24) 0;
+}
+
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: var(--spacing-8);
+}
+
+.advantage-card {
+    background: var(--primary-50);
+    border-radius: var(--radius-2xl);
+    padding: var(--spacing-8);
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-normal);
+    border: 1px solid var(--primary-200);
+    position: relative;
+    overflow: hidden;
+}
+
+.advantage-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--gradient-primary);
+}
+
+.advantage-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-xl);
+}
+
+.advantage-icon {
+    width: 64px;
+    height: 64px;
+    background: var(--gradient-primary);
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--spacing-6);
+    font-size: var(--font-size-2xl);
+    color: white;
+}
+
+.advantage-card h3 {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    color: var(--primary-900);
+    margin-bottom: var(--spacing-4);
+}
+
+.advantage-card p {
+    color: var(--primary-600);
+    margin-bottom: var(--spacing-6);
+    line-height: 1.6;
+}
+
+.advantage-highlight {
+    background: white;
+    padding: var(--spacing-3) var(--spacing-4);
+    border-radius: var(--radius-lg);
+    border-left: 4px solid var(--success-500);
+    font-size: var(--font-size-sm);
+    color: var(--primary-700);
+}
+
+.advantage-highlight strong {
+    color: var(--success-600);
+}
+
+/* Professionals Section */
+.professionals {
+    background: var(--primary-50);
+    padding: var(--spacing-24) 0;
+}
+
+.professionals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: var(--spacing-8);
+}
+
+.professional-card {
+    background: white;
+    border-radius: var(--radius-2xl);
+    padding: var(--spacing-8);
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-normal);
+    border: 1px solid var(--primary-200);
+}
+
+.professional-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--accent-300);
+}
+
+.professional-header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-4);
+    margin-bottom: var(--spacing-6);
+}
+
+.tech-icon {
+    width: 60px;
+    height: 60px;
+    background: var(--gradient-primary);
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: var(--font-size-2xl);
+}
+
+.tech-info h3 {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    color: var(--primary-900);
+    margin-bottom: var(--spacing-1);
+}
+
+.tech-info p {
+    color: var(--primary-600);
+    margin: 0;
+}
+
+.professional-details {
+    margin-bottom: var(--spacing-6);
+}
+
+.experience {
+    background: var(--accent-100);
+    color: var(--accent-700);
+    padding: var(--spacing-2) var(--spacing-3);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: var(--spacing-3);
+}
+
+.skills {
+    color: var(--primary-600);
+    font-size: var(--font-size-sm);
+    margin-bottom: var(--spacing-4);
+    line-height: 1.5;
+}
+
+.price-comparison {
+    background: var(--primary-50);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-4);
+    margin-bottom: var(--spacing-6);
+}
+
+.market-price {
+    color: var(--primary-500);
+    font-size: var(--font-size-sm);
+    text-decoration: line-through;
+    margin-bottom: var(--spacing-1);
+}
+
+.our-price {
+    color: var(--success-600);
+    font-size: var(--font-size-xl);
+    font-weight: 800;
+    margin-bottom: var(--spacing-1);
+}
+
+.economy {
+    color: var(--success-700);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+}
+
+.btn-block {
+    width: 100%;
+    justify-content: center;
+}
+
+/* Urgency Section */
+.urgency {
+    background: linear-gradient(135deg, var(--error-600) 0%, #dc2626 100%);
+    color: white;
+    padding: var(--spacing-16) 0;
+}
+
+.urgency-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--spacing-12);
+    align-items: center;
+}
+
+.urgency-title {
+    font-size: var(--font-size-3xl);
+    font-weight: 800;
+    color: white;
+    margin-bottom: var(--spacing-4);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+}
+
+.urgency-description {
+    font-size: var(--font-size-lg);
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: var(--spacing-8);
+    line-height: 1.7;
+}
+
+.urgency-counter {
+    display: flex;
+    gap: var(--spacing-6);
+    margin-bottom: var(--spacing-6);
+}
+
+.counter-item {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: var(--spacing-4);
+    border-radius: var(--radius-lg);
+    backdrop-filter: blur(10px);
+}
+
+.counter-number {
+    display: block;
+    font-size: var(--font-size-2xl);
+    font-weight: 800;
+    color: white;
+    margin-bottom: var(--spacing-1);
+}
+
+.counter-label {
+    font-size: var(--font-size-sm);
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.urgency-cta {
+    text-align: center;
+}
+
+.urgency-note {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: var(--font-size-sm);
+    margin-top: var(--spacing-4);
+    font-weight: 500;
+}
+
+/* Process Outsourcing */
+.process-outsourcing {
+    background: white;
+    padding: var(--spacing-24) 0;
+}
+
+/* Testimonials Outsourcing */
+.testimonials-outsourcing {
+    background: var(--primary-50);
+    padding: var(--spacing-24) 0;
+}
+
+.testimonial-result {
+    background: var(--success-100);
+    color: var(--success-700);
+    padding: var(--spacing-2) var(--spacing-3);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    margin-top: var(--spacing-2);
+}
+
+/* Contact Outsourcing */
+.contact-outsourcing {
+    background: white;
+    padding: var(--spacing-24) 0;
+}
+
+.contact-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-6);
+    margin-top: var(--spacing-8);
+}
+
+.contact-benefit {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-4);
+}
+
+.contact-benefit i {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    background: var(--gradient-primary);
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: var(--font-size-lg);
+}
+
+.contact-benefit h4 {
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    color: var(--primary-900);
+    margin-bottom: var(--spacing-1);
+}
+
+.contact-benefit p {
+    color: var(--primary-600);
+    margin: 0;
+    font-size: var(--font-size-sm);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-4);
+}
+
+.form-note {
+    text-align: center;
+    color: var(--primary-500);
+    font-size: var(--font-size-sm);
+    margin-top: var(--spacing-4);
+}
+
+.form-note i {
+    color: var(--success-500);
+}
+
+/* Footer Outsourcing */
+.footer-outsourcing {
+    background: var(--primary-900);
+    color: white;
+    padding: var(--spacing-16) 0 var(--spacing-8);
+}
+
+.footer-outsourcing .footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: var(--spacing-12);
+    margin-bottom: var(--spacing-12);
+}
+
+.footer-outsourcing .footer-brand {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    font-size: var(--font-size-2xl);
+    font-weight: 800;
+    margin-bottom: var(--spacing-4);
+}
+
+.footer-outsourcing .footer-brand i {
+    color: var(--warning-400);
+}
+
+.footer-outsourcing .footer-section p {
+    color: var(--primary-400);
+    margin-bottom: var(--spacing-6);
+}
+
+.footer-outsourcing .footer-section h4 {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    color: white;
+    margin-bottom: var(--spacing-4);
+}
+
+.footer-outsourcing .footer-section ul {
+    list-style: none;
+}
+
+.footer-outsourcing .footer-section li {
+    margin-bottom: var(--spacing-2);
+}
+
+.footer-outsourcing .footer-section a {
+    color: var(--primary-400);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.footer-outsourcing .footer-section a:hover {
+    color: var(--warning-400);
+}
+
+.footer-outsourcing .social-links {
+    display: flex;
+    gap: var(--spacing-3);
+}
+
+.footer-outsourcing .social-link {
+    width: 40px;
+    height: 40px;
+    background: var(--primary-800);
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-300);
+    transition: all var(--transition-fast);
+}
+
+.footer-outsourcing .social-link:hover {
+    background: var(--warning-600);
+    color: white;
+}
+
+.footer-outsourcing .footer-bottom {
+    border-top: 1px solid var(--primary-800);
+    padding-top: var(--spacing-8);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-4);
+}
+
+.footer-outsourcing .footer-bottom p {
+    color: var(--primary-400);
+    margin: 0;
+}
+
+.footer-outsourcing .footer-links {
+    display: flex;
+    gap: var(--spacing-6);
+}
+
+.footer-outsourcing .footer-links a {
+    color: var(--primary-400);
+    text-decoration: none;
+    font-size: var(--font-size-sm);
+    transition: color var(--transition-fast);
+}
+
+.footer-outsourcing .footer-links a:hover {
+    color: var(--warning-400);
+}
+
+/* Floating CTA Outsourcing */
+.floating-cta {
+    position: fixed;
+    bottom: var(--spacing-6);
+    right: var(--spacing-6);
+    z-index: 999;
+    transform: translateY(100px);
+    transition: transform var(--transition-normal);
+}
+
+.floating-cta.show {
+    transform: translateY(0);
+}
+
+.floating-cta .btn {
+    box-shadow: 0 10px 25px rgba(245, 158, 11, 0.3);
+    animation: pulse-orange 2s infinite;
+}
+
+@keyframes pulse-orange {
+    0% {
+        box-shadow: 0 10px 25px rgba(245, 158, 11, 0.3);
+    }
+    50% {
+        box-shadow: 0 10px 35px rgba(245, 158, 11, 0.5);
+    }
+    100% {
+        box-shadow: 0 10px 25px rgba(245, 158, 11, 0.3);
+    }
+}
+
+/* Responsive Design for Outsourcing */
+@media (max-width: 768px) {
+    .hero-outsourcing .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .hero-outsourcing .hero-title {
+        font-size: var(--font-size-4xl);
+    }
+    
+    .hero-benefits {
+        align-items: center;
+    }
+    
+    .hero-outsourcing .hero-cta {
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .trust-indicators {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .urgency-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .urgency-counter {
+        justify-content: center;
+    }
+    
+    .professionals-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-outsourcing .footer-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-8);
+    }
+    
+    .footer-outsourcing .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-outsourcing .hero-title {
+        font-size: var(--font-size-3xl);
+    }
+    
+    .urgency-title {
+        font-size: var(--font-size-2xl);
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .urgency-counter {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .team-member {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .professional-header {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Accessibility Improvements */
+@media (prefers-reduced-motion: reduce) {
+    .urgency-badge {
+        animation: none;
+    }
+    
+    .floating-cta .btn {
+        animation: none;
+    }
+}

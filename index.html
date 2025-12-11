@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Up - Transformação Digital e Desenvolvimento de Sistemas</title>
+    <meta name="description" content="Especialistas em Transformação Digital, Outsourcing de TI e Desenvolvimento de Sistemas sob demanda. Impulsione sua empresa com tecnologia de ponte.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <i class="fas fa-rocket"></i>
+                    <span>Tech Up</span>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="#inicio" class="nav-link">Início</a>
+                    <a href="#sobre" class="nav-link">Sobre</a>
+                    <a href="#servicos" class="nav-link">Serviços</a>
+                    <a href="#processo" class="nav-link">Processo</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                </div>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background">
+            <div class="hero-pattern"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Transforme sua Empresa com
+                        <span class="gradient-text">Tecnologia de Ponta</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Especialistas em Transformação Digital, Outsourcing de TI e Desenvolvimento de Sistemas sob demanda. 
+                        Impulsione sua empresa com soluções inteligentes e escaláveis.
+                    </p>
+                    <div class="hero-cta">
+                        <button class="btn btn-primary" onclick="scrollToSection('contato')">
+                            <i class="fas fa-rocket"></i>
+                            Iniciar Transformação
+                        </button>
+                        <button class="btn btn-secondary" onclick="scrollToSection('servicos')">
+                            <i class="fas fa-play"></i>
+                            Conhecer Serviços
+                        </button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">+20</span>
+                            <span class="stat-label">Projetos Entregues</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">+10</span>
+                            <span class="stat-label">Clientes Atendidos</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Satisfação</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="code-box">
+                        <div class="code-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="code-title">TechUpEngine.js</span>
+                        </div>
+
+                        <pre class="code-content"><code>
+<span class="kw">function</span> <span class="fn">transformBusiness</span>() {
+    <span class="kw">const</span> result = <span class="fn">optimizeProcesses</span>();
+
+    <span class="comment">// Aumentamos sua eficiência multiplicando resultados</span>
+    <span class="kw">return</span> result <span class="op">*</span> <span class="num">10</span>;
+}
+                        </code></pre>
+
+                        <div class="code-hint">
+                            🚀 A Tech Up multiplica seus resultados por <strong>10x</strong>.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sobre a Tech Up</h2>
+                <p class="section-subtitle">Inovação e excelência em tecnologia</p>
+            </div>
+
+            <div class="about-content">
+                <!-- COLUNA ESQUERDA: título + texto + features em 2 colunas -->
+                <div class="about-main">
+                    <div class="about-info">
+                        <h3 class="about-title">
+                            Somos especialistas em transformar desafios empresariais 
+                            em <span class="highlight">soluções tecnológicas inteligentes</span>
+                        </h3>
+
+                        <p class="about-description">
+                            Na Tech Up, acreditamos que a tecnologia é o principal motor de crescimento das empresas modernas. 
+                            Com mais de 10 anos de experiência no mercado, ajudamos organizações a alcançarem seu potencial máximo 
+                            através de soluções digitais inovadoras e personalizadas.
+                        </p>
+                    </div>
+
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Excelência Comprovada</h4>
+                                <p>Equipe certificada e atualizada com as últimas tecnologias</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Parceria de Confiança</h4>
+                                <p>Relacionamentos duradouros baseados em transparência</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Resultados Mensuráveis</h4>
+                                <p>Foco em ROI e impacto real no seu negócio</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COLUNA DIREITA: prédio -->
+                <div class="about-visual">
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-building"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Services Section -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossos Serviços</h2>
+                <p class="section-subtitle">Soluções completas para transformar sua empresa</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-digital-tachograph"></i>
+                    </div>
+                    <h3 class="service-title">Transformação Digital</h3>
+                    <p class="service-description">
+                        Diagnóstico completo, planejamento estratégico e implementação de soluções 
+                        digitais que revolucionam seus processos e aumentam a eficiência.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Diagnóstico de maturidade digital</li>
+                        <li><i class="fas fa-check"></i> Roadmap de transformação</li>
+                        <li><i class="fas fa-check"></i> Gestão da mudança</li>
+                        <li><i class="fas fa-check"></i> Capacitação de equipes</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="service-title">Desenvolvimento de Sistemas</h3>
+                    <p class="service-description">
+                        Criação de sistemas personalizados, aplicações web e mobile 
+                        com as mais modernas tecnologias e metodologias ágeis.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Sistemas sob demanda</li>
+                        <li><i class="fas fa-check"></i> Aplicações web e mobile</li>
+                        <li><i class="fas fa-check"></i> Integrações de sistemas</li>
+                        <li><i class="fas fa-check"></i> Manutenção e evolução</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="service-title">Outsourcing de TI</h3>
+                    <p class="service-description">
+                        Alocação de profissionais especializados para compor sua equipe 
+                        com flexibilidade, redução de custos e alta qualidade.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Desenvolvedores especializados</li>
+                        <li><i class="fas fa-check"></i> Analistas e arquitetos</li>
+                        <li><i class="fas fa-check"></i> Suporte técnico</li>
+                        <li><i class="fas fa-check"></i> Gestão de projetos</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3 class="service-title">Consultoria Tecnológica</h3>
+                    <p class="service-description">
+                        Análise estratégica e recomendações personalizadas para 
+                        otimizar sua infraestrutura e processos tecnológicos.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Auditoria tecnológica</li>
+                        <li><i class="fas fa-check"></i> Arquitetura de soluções</li>
+                        <li><i class="fas fa-check"></i> Governança de TI</li>
+                        <li><i class="fas fa-check"></i> Planejamento estratégico</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="processo" class="process">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nosso Processo</h2>
+                <p class="section-subtitle">Metodologia comprovada para entregar resultados excepcionais</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step" data-aos="fade-right">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Diagnóstico e Análise</h3>
+                        <p>Entendemos profundamente seus objetivos de negócio, desafios atuais e oportunidades de melhoria através de análise detalhada.</p>
+                        <ul class="step-deliverables">
+                            <li>Levantamento de requisitos</li>
+                            <li>Análise de processos</li>
+                            <li>Diagnóstico de gaps</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="process-step" data-aos="fade-left">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Planejamento e Estratégia</h3>
+                        <p>Desenvolvemos um roadmap personalizado com soluções tecnológicas alinhadas aos seus objetivos e orçamento.</p>
+                        <ul>
+                            <li>Definição de escopo</li>
+                            <li>Arquitetura da solução</li>
+                            <li>Cronograma e budget</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="process-step" data-aos="fade-right">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Desenvolvimento e Implementação</h3>
+                        <p>Executamos o projeto utilizando metodologias ágeis, garantindo entregas incrementais e feedback contínuo.</p>
+                        <ul>
+                            <li>Desenvolvimento ágil</li>
+                            <li>Testes e qualidade</li>
+                            <li>Entregas parciais</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="process-step" data-aos="fade-left">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Monitoramento e Suporte</h3>
+                        <p>Acompanhamos a performance, realizamos ajustes e fornecemos suporte contínuo para garantir resultados duradouros.</p>
+                        <ul>
+                            <li>Monitoramento 24/7</li>
+                            <li>Manutenção preventiva</li>
+                            <li>Evolução contínua</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients / Social Proof Section -->
+    <section id="clientes" class="social-proof">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Clientes</h2>
+                <p class="section-subtitle">Marcas que confiam na nossa experiência em tecnologia</p>
+            </div>
+
+            <div class="clients-grid">
+                <!-- Sura Seguros -->
+                <div class="client-logo">
+                    <img src="img/Seguros_SURA.png" alt="Sura Seguros">
+                </div>
+
+                <!-- Mastercard -->
+                <div class="client-logo">
+                    <img src="img/MasterCard.png" alt="Mastercard">
+                </div>
+
+                <!-- Wipro -->
+                <div class="client-logo">
+                    <img src="img/Wipro.png" alt="Wipro">
+                </div>
+
+                <!-- Banco Macro -->
+                <div class="client-logo">
+                    <img src="img/macro.png" alt="Banco Macro">
+                </div>
+
+                <!-- BR Mania (usando logo da Vibra / BR Mania) -->
+                <div class="client-logo">
+                    <img src="img/Logo_Vibra.png" alt="BR Mania / Vibra">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">O que dizem nossos clientes</h2>
+                <p class="section-subtitle">Histórias de sucesso que nos orgulham</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-up">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"A Tech Up transformou completamente nossa operação. O sistema desenvolvido aumentou nossa produtividade em 40% e reduziu custos operacionais em 25%."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Carlos Mendes</h4>
+                            <p>CEO - TechLogística</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Profissionalismo e expertise extraordinários. A equipe da Tech Up entendeu perfeitamente nossas necessidades e entregou uma solução acima das expectativas."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mariana Costa</h4>
+                            <p>CTO - FinanCorp</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"O processo de transformação digital foi muito mais suave do que imaginávamos. A equipe nos apoiou em cada etapa do projeto."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Ricardo Oliveira</h4>
+                            <p>Diretor - HealthCare Plus</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Pronto para transformar seu negócio?</h2>
+                <p class="cta-description">
+                    Entre em contato com nossos especialistas e descubra como podemos impulsionar 
+                    sua empresa rumo ao sucesso digital.
+                </p>
+                <button class="btn btn-primary btn-large" onclick="scrollToSection('contato')">
+                    <i class="fas fa-rocket"></i>
+                    Começar Agora
+                </button>
+                <p class="cta-note">* Consultoria inicial gratuita sem compromisso</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Fale com nossos especialistas</h3>
+                    <p>Estamos prontos para entender suas necessidades e criar a solução ideal para seu negócio.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <div class="contact-item-title">Telefone</div>
+                                <div class="contact-item-info">(14) 95654-2204</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <div class="contact-item-title">Email</div>
+                                <div class="contact-item-info">contato@techup.com.br</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <div class="contact-item-title">Endereço</div>
+                                <div class="contact-item-info">Botucatu - SP - Brasil</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nome Completo</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Corporativo</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Telefone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="company">Empresa</label>
+                        <input type="text" id="company" name="company">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">Serviço de Interesse</label>
+                        <select id="service" name="service" required>
+                            <option value="">Selecione um serviço</option>
+                            <option value="transformacao">Transformação Digital</option>
+                            <option value="desenvolvimento">Desenvolvimento de Sistemas</option>
+                            <option value="outsourcing">Outsourcing de TI</option>
+                            <option value="consultoria">Consultoria Tecnológica</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Conte-nos sobre seu projeto ou desafio..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <i class="fas fa-rocket"></i>
+                        <span>Tech Up</span>
+                    </div>
+                    <p>Transformando empresas através de tecnologia inovadora e soluções personalizadas.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#servicos">Transformação Digital</a></li>
+                        <li><a href="#servicos">Desenvolvimento de Sistemas</a></li>
+                        <li><a href="#servicos">Outsourcing de TI</a></li>
+                        <li><a href="#servicos">Consultoria Tecnológica</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#processo">Nosso Processo</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +55 (11) 99999-9999</li>
+                        <li><i class="fas fa-envelope"></i> contato@techup.com.br</li>
+                        <li><i class="fas fa-map-marker-alt"></i> São Paulo, SP</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2019 Tech Up Soluções em Tecnologia. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating CTA -->
+    <div class="floating-cta" id="floating-cta">
+        <button class="btn btn-primary" onclick="scrollToSection('contato')">
+            <i class="fas fa-comments"></i>
+            Fale Conosco
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+</html>
